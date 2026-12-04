@@ -1,16 +1,16 @@
 {
-  "slot": "close",
+  "slot": "intraday",
   "rows": 9,
   "failed": 0,
   "incomplete_changes": 0,
   "warnings": [],
-  "generated_at_kst": "2026-12-03T17:00:06+09:00",
+  "generated_at_kst": "2026-12-04T10:01:59+09:00",
   "generation_time_state": "recorded",
-  "latest_fetched_at_kst": "2026-12-03T17:00:03+09:00",
-  "last_attempt_at_kst": "2026-12-03T17:00:06+09:00",
-  "last_attempt_slot": "close",
+  "latest_fetched_at_kst": "2026-12-04T10:01:58+09:00",
+  "last_attempt_at_kst": "2026-12-04T10:01:59+09:00",
+  "last_attempt_slot": "intraday",
   "last_attempt_state": "collected",
-  "last_attempt_event": "schedule",
-  "last_attempt_schedule_expression": "32 6 * * 1-5",
-  "last_attempt_run_id": "47062502667"
+  "last_attempt_event": "workflow_dispatch",
+  "last_attempt_schedule_expression": null,
+  "last_attempt_run_id": "47240010904"
 }
