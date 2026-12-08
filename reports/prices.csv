@@ -1,10 +1,10 @@
 ﻿code,name,price_krw,change_krw,change_pct,prev_close,base_price,ex_flag,price_date,fetched_at_kst,status,price_type,price_date_source,sign_source,price_field
-0035T0,PLUS 글로벌휴머노이드로봇액티브,16610,-20,-0.12,16630,16630,none,20261208(별도 일별 행 대조),2026-12-08T14:30:42+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-442580,PLUS 글로벌HBM반도체,68650,+85,+0.12,68565,68565,none,20261208(별도 일별 행 대조),2026-12-08T14:30:46+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-487230,KODEX 미국AI전력핵심인프라,14075,-370,-2.56,14445,14445,none,20261208(별도 일별 행 대조),2026-12-08T14:30:49+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-456600,TIME 글로벌AI인공지능액티브,42320,-500,-1.17,42820,42820,none,20261208(별도 일별 행 대조),2026-12-08T14:30:53+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-478150,TIME 글로벌우주테크&방산액티브,16720,-140,-0.83,16860,16860,none,20261208(별도 일별 행 대조),2026-12-08T14:30:56+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-357870,TIGER CD금리투자KIS(합성),58295,+10,+0.02,58285,58285,none,20261208(별도 일별 행 대조),2026-12-08T14:31:00+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-381180,TIGER 미국필라델피아반도체나스닥,31330,-55,-0.18,31385,31385,none,20261208(별도 일별 행 대조),2026-12-08T14:31:04+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-360750,TIGER 미국S&P500,23700,0,0,23700,23700,none,20261208(별도 일별 행 대조),2026-12-08T14:31:07+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
-379810,KODEX 미국나스닥100,23205,+20,+0.09,23185,23185,none,20261208(별도 일별 행 대조),2026-12-08T14:31:11+09:00,observed,intraday_stck_prpr,query_date_crosschecked_daily_row,prdy_vrss_sign,stck_prpr
+0035T0,PLUS 글로벌휴머노이드로봇액티브,16660,+30,+0.18,16630,16630,none,20261208,2026-12-08T15:32:21+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+442580,PLUS 글로벌HBM반도체,68905,+340,+0.50,68565,68565,none,20261208,2026-12-08T15:32:24+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+487230,KODEX 미국AI전력핵심인프라,14160,-285,-1.97,14445,14445,none,20261208,2026-12-08T15:32:28+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+456600,TIME 글로벌AI인공지능액티브,42660,-160,-0.37,42820,42820,none,20261208,2026-12-08T15:32:31+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+478150,TIME 글로벌우주테크&방산액티브,16760,-100,-0.59,16860,16860,none,20261208,2026-12-08T15:32:35+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+357870,TIGER CD금리투자KIS(합성),58295,+10,+0.02,58285,58285,none,20261208,2026-12-08T15:32:38+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+381180,TIGER 미국필라델피아반도체나스닥,31540,+155,+0.49,31385,31385,none,20261208,2026-12-08T15:32:42+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+360750,TIGER 미국S&P500,23740,+40,+0.17,23700,23700,none,20261208,2026-12-08T15:32:46+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
+379810,KODEX 미국나스닥100,23275,+90,+0.39,23185,23185,none,20261208,2026-12-08T15:32:49+09:00,observed,daily_unconfirmed,stck_bsop_date,prdy_vrss_sign,stck_clpr
