@@ -1,15 +1,15 @@
 {
-  "generated_at_kst": "2026-12-08T06:31:16+09:00",
+  "generated_at_kst": "2026-12-09T06:31:15+09:00",
   "indicator_count": 24,
   "rows": 43,
   "observed_sources": 38,
   "unavailable_sources": 5,
   "morning_refresh_state": "collected",
   "morning_source_mode": "local_same_run",
-  "downloaded_morning_run_id": 47923659403,
+  "downloaded_morning_run_id": 48165952737,
   "source_gate_exit_code": 0,
-  "latest_fetched_at_kst": "2026-12-08T06:31:30+09:00",
-  "oldest_fetched_at_kst": "2026-12-08T06:30:39+09:00",
+  "latest_fetched_at_kst": "2026-12-09T06:31:23+09:00",
+  "oldest_fetched_at_kst": "2026-12-09T06:30:42+09:00",
   "etf_export_state": "not_run",
   "flows": {
     "file": "reports/flows.csv",
@@ -37,10 +37,10 @@
     }
   },
   "yield_equity_monitor": {
-    "regime": "insufficient_data",
-    "reason": "market_date_mismatch_across_required_inputs",
+    "regime": "rate_shock_pressure",
+    "reason": "high_or_jumping_us10y_pressuring_equities",
     "us10y_zone": "high_pressure",
-    "curve_30y_5y_bps": 50,
+    "curve_30y_5y_bps": 53,
     "thresholds": {
       "us10y_eased_max_pct": "4.50",
       "us10y_pressure_min_pct": "5.00",
@@ -50,38 +50,38 @@
     "inputs": {
       "us10y": {
         "source": "US Treasury",
-        "market_date": "20261203",
-        "value": "5.08",
-        "change_value": "+0.01"
+        "market_date": "20261208",
+        "value": "5.01",
+        "change_value": "0.00"
       },
       "us5y": {
         "source": "US Treasury",
-        "market_date": "20261203",
-        "value": "4.92",
+        "market_date": "20261208",
+        "value": "4.85",
         "change_value": "+0.01"
       },
       "us30y": {
         "source": "US Treasury",
-        "market_date": "20261203",
-        "value": "5.42",
-        "change_value": "0.00"
+        "market_date": "20261208",
+        "value": "5.38",
+        "change_value": "+0.01"
       },
       "sp500": {
         "source": "KIS",
-        "market_date": "20261207",
-        "value": "7222.54",
-        "change_value": "-74.53"
+        "market_date": "20261208",
+        "value": "7257.08",
+        "change_value": "+34.54"
       },
       "sox": {
         "source": "KIS",
-        "market_date": "20261207",
-        "value": "8991.85",
-        "change_value": "-370.63"
+        "market_date": "20261208",
+        "value": "8933.82",
+        "change_value": "-58.03"
       },
       "cnn_fear_greed": {
         "source": "finhacker.cz",
-        "market_date": "20261207",
-        "value": "32",
+        "market_date": "20261208",
+        "value": "31",
         "change_value": null
       }
     },
