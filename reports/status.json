@@ -4,13 +4,13 @@
   "failed": 0,
   "incomplete_changes": 0,
   "warnings": [],
-  "generated_at_kst": "2026-12-10T10:01:17+09:00",
+  "generated_at_kst": "2026-12-10T14:31:06+09:00",
   "generation_time_state": "recorded",
-  "latest_fetched_at_kst": "2026-12-10T10:01:16+09:00",
-  "last_attempt_at_kst": "2026-12-10T10:01:17+09:00",
+  "latest_fetched_at_kst": "2026-12-10T14:31:05+09:00",
+  "last_attempt_at_kst": "2026-12-10T14:31:06+09:00",
   "last_attempt_slot": "intraday",
   "last_attempt_state": "collected",
   "last_attempt_event": "workflow_dispatch",
   "last_attempt_schedule_expression": null,
-  "last_attempt_run_id": "48444713637"
+  "last_attempt_run_id": "48480055741"
 }
