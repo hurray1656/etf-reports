@@ -18,10 +18,10 @@
   "generated_at_kst": "2026-12-14T15:33:09+09:00",
   "generation_time_state": "recorded",
   "latest_fetched_at_kst": "2026-12-14T15:33:06+09:00",
-  "last_attempt_at_kst": "2026-12-15T00:08:26+09:00",
+  "last_attempt_at_kst": "2026-12-15T08:04:17+09:00",
   "last_attempt_slot": "intraday",
   "last_attempt_state": "skipped_outside_window",
   "last_attempt_event": "schedule",
-  "last_attempt_schedule_expression": "0 1 * * 1-5",
-  "last_attempt_run_id": "49317691949"
+  "last_attempt_schedule_expression": "30 5 * * 1-5",
+  "last_attempt_run_id": "49415424705"
 }
