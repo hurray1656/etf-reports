@@ -1,27 +1,16 @@
 {
-  "slot": "close",
+  "slot": "intraday",
   "rows": 14,
   "failed": 0,
   "incomplete_changes": 0,
-  "warnings": [
-    {
-      "code": "448330",
-      "name": "KODEX 삼성전자채권혼합",
-      "prev_close": "15584",
-      "implied_prev": "15585",
-      "base_price": "15585",
-      "diff": "+1",
-      "ex_flag": "ex_distribution",
-      "reason": "ex_adjusted_base_price"
-    }
-  ],
-  "generated_at_kst": "2026-12-14T15:33:09+09:00",
+  "warnings": [],
+  "generated_at_kst": "2026-12-15T10:01:41+09:00",
   "generation_time_state": "recorded",
-  "latest_fetched_at_kst": "2026-12-14T15:33:06+09:00",
-  "last_attempt_at_kst": "2026-12-15T08:04:17+09:00",
+  "latest_fetched_at_kst": "2026-12-15T10:01:40+09:00",
+  "last_attempt_at_kst": "2026-12-15T10:01:41+09:00",
   "last_attempt_slot": "intraday",
-  "last_attempt_state": "skipped_outside_window",
-  "last_attempt_event": "schedule",
-  "last_attempt_schedule_expression": "30 5 * * 1-5",
-  "last_attempt_run_id": "49415424705"
+  "last_attempt_state": "collected",
+  "last_attempt_event": "workflow_dispatch",
+  "last_attempt_schedule_expression": null,
+  "last_attempt_run_id": "49434350989"
 }
