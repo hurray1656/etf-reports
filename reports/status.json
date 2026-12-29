@@ -18,10 +18,10 @@
   "generated_at_kst": "2026-12-29T14:31:47+09:00",
   "generation_time_state": "recorded",
   "latest_fetched_at_kst": "2026-12-29T14:31:46+09:00",
-  "last_attempt_at_kst": "2026-12-29T14:31:47+09:00",
-  "last_attempt_slot": "intraday",
-  "last_attempt_state": "collected",
+  "last_attempt_at_kst": "2026-12-29T16:17:31+09:00",
+  "last_attempt_slot": "close",
+  "last_attempt_state": "auth_failed",
   "last_attempt_event": "workflow_dispatch",
   "last_attempt_schedule_expression": null,
-  "last_attempt_run_id": "52456964311"
+  "last_attempt_run_id": "52465140254"
 }
