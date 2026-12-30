@@ -1,27 +1,16 @@
 {
-  "slot": "test",
+  "slot": "intraday",
   "rows": 14,
   "failed": 0,
   "incomplete_changes": 0,
-  "warnings": [
-    {
-      "code": "438100",
-      "name": "ACE 미국나스닥100미국채혼합50액티브",
-      "prev_close": "14094",
-      "implied_prev": "14095",
-      "base_price": "미확보",
-      "diff": "+1",
-      "ex_flag": "ex_distribution",
-      "reason": "continuity_mismatch"
-    }
-  ],
-  "generated_at_kst": "2026-12-30T06:08:46+09:00",
+  "warnings": [],
+  "generated_at_kst": "2026-12-30T10:02:14+09:00",
   "generation_time_state": "recorded",
-  "latest_fetched_at_kst": "2026-12-30T06:08:45+09:00",
-  "last_attempt_at_kst": "2026-12-30T06:08:46+09:00",
-  "last_attempt_slot": "test",
+  "latest_fetched_at_kst": "2026-12-30T10:02:13+09:00",
+  "last_attempt_at_kst": "2026-12-30T10:02:14+09:00",
+  "last_attempt_slot": "intraday",
   "last_attempt_state": "collected",
   "last_attempt_event": "workflow_dispatch",
   "last_attempt_schedule_expression": null,
-  "last_attempt_run_id": "52614124207"
+  "last_attempt_run_id": "52650768510"
 }
