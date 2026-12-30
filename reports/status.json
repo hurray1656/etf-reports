@@ -7,10 +7,10 @@
   "generated_at_kst": "2026-12-30T10:02:14+09:00",
   "generation_time_state": "recorded",
   "latest_fetched_at_kst": "2026-12-30T10:02:13+09:00",
-  "last_attempt_at_kst": "2026-12-30T10:02:14+09:00",
+  "last_attempt_at_kst": "2026-12-30T14:32:35+09:00",
   "last_attempt_slot": "intraday",
-  "last_attempt_state": "collected",
+  "last_attempt_state": "auth_failed",
   "last_attempt_event": "workflow_dispatch",
   "last_attempt_schedule_expression": null,
-  "last_attempt_run_id": "52650768510"
+  "last_attempt_run_id": "52687242928"
 }
